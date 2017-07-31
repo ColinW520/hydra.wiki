@@ -1,1 +1,1 @@
-Welcome to the hydra wiki!
+Put information about dev process here.
